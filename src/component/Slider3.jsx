@@ -1,9 +1,11 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
 import Slider from 'react-slick'
+import { useNavigate } from 'react-router-dom'
 
 function Slider3() {
 
+    const navigate = useNavigate()
     const [data, setData] = useState([])
     const [loader, setLoader] = useState(true)
 
@@ -42,7 +44,7 @@ function Slider3() {
                 {!loader
                     ? data.map((e, i) => (
                         <div key={i} className='px-2'>
-                            <div className='w-full border border-[gray] rounded-sm overflow-hidden'>
+                            <div onClick={() => navigate(`/product/${e.id}`)} className='w-full border border-[gray] rounded-sm overflow-hidden cursor-pointer'>
                                 <div className='w-full relative'>
                                     <img src={e.mainImage} alt="" />
                                     <div className='border border-[gray] absolute bottom-1 left-1 px-3 py-2 bg-white rounded text-xs font-bold'><i className="fa-solid fa-star text-[#FFD232] mr-1"></i>{e.rating.rate}</div>

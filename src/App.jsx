@@ -6,6 +6,7 @@ import Product from "./pages/product"
 import SingleProduct from "./pages/singleProduct"
 import Wishlist from "./pages/wishlist"
 import Cart from "./pages/cart"
+import Checkout from "./pages/checkout"
 import PrivateRoute from "./PrivateRoute/PrivateRoute"
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <Route path="/product/:id" element={<SingleProduct />}></Route>
           <Route path="/wishlist" element={<PrivateRoute><Wishlist /></PrivateRoute>}></Route>
           <Route path="/cart" element={<PrivateRoute><Cart /></PrivateRoute>}></Route>
+          <Route path="/checkout" element={<PrivateRoute><Checkout /></PrivateRoute>}></Route>
         </Routes>
       </BrowserRouter>
     </>

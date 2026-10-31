@@ -129,7 +129,7 @@ function Cart() {
                                         <p className='text-xs text-[#357BB4] font-bold'>VIEW DETAILS</p>
                                     </div>
                                     <div>
-                                        <button className='px-15 py-2 rounded cursor-pointer font-bold text-sm bg-[#FEBF00] hover:bg-black hover:text-[#FEBF00]'>PROCEED</button>
+                                        <button className='px-15 py-2 rounded cursor-pointer font-bold text-sm bg-[#FEBF00] hover:bg-black hover:text-[#FEBF00]' onClick={() => navigate('/checkout')}>PROCEED</button>
                                     </div>
                                 </div>
                             </div>
@@ -200,7 +200,7 @@ function Cart() {
                                     <p className='text-sm text-gray-500 mt-3 font-semibold flex justify-between'>Bag Discount <span className='text-[green]'>-₹{cart.reduce((acc, e) => acc + (e.mrp - e.price) * e.quantity, 0)}</span></p>
                                     <p className='text-sm text-gray-500 mt-3 font-semibold flex justify-between'>Delivery Fee <span className='text-[green]'>Free</span></p>
                                     <p className='border border-[green] rounded mt-5 w-full text-sm text-gray-500 font-semibold flex justify-center px-5 py-2 bg-green-100 text-gray-600'>Yayy! You get <span className='ml-1 mr-1 font-bold text-green-600'>FREE delivery</span> on this order</p>
-                                    <button className='mt-5 w-full tracking-wide px-15 py-2 rounded cursor-pointer font-bold text-sm bg-[#FEBF00] hover:bg-black hover:text-[#FEBF00]'>PROCEED</button>
+                                    <button className='mt-5 w-full tracking-wide px-15 py-2 rounded cursor-pointer font-bold text-sm bg-[#FEBF00] hover:bg-black hover:text-[#FEBF00]' onClick={() => navigate('/checkout')}>PROCEED</button>
                                 </div>
                                 <div className='flex justify-evenly items-center mt-10 mb-10'>
                                     <div className='flex flex-col justify-center items-center'>

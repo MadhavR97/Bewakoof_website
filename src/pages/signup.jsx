@@ -23,7 +23,7 @@ function Signup() {
     // Regex patterns for validation
     const usernameRegex = /^[a-zA-Z0-9]{3,}$/;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+    const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d@]{8,}$/;
 
     // Validation checks
     const isValidUsername = usernameRegex.test(user.username);
